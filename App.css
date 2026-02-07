@@ -1,0 +1,107 @@
+
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Main layout */
+.app {
+  display: flex;
+  height: 100%;
+  width: 100%;
+}
+
+/* LEFT PANEL */
+.side-panel {
+  width: 380px;
+  min-width: 360px;
+  background: #ffffff;
+  border-right: 1px solid #e0e0e0;
+  padding: 16px;
+  overflow-y: auto;
+}
+
+/* Text styles */
+.place-name {
+  margin: 0;
+  font-size: 22px;
+}
+
+.rating {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+.address {
+  color: #555;
+  font-size: 14px;
+}
+
+/* Gallery */
+.gallery {
+  display: flex;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.gallery img {
+  width: 110px;
+  height: 80px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+/* Timings button */
+.toggle-btn {
+  background: #e8f0fe;
+  border: 1px solid #1a73e8;
+  color: #1a73e8;
+  padding: 6px 12px;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-bottom: 8px;
+}
+
+/* Timings list */
+.timings {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 14px;
+}
+
+.timings li {
+  padding: 4px 0;
+}
+
+/* RIGHT MAP PANEL */
+.map-area {
+  flex: 1;
+  background: #e5e5e5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  color: #777;
+}
+
+/* MOBILE VIEW → Bottom Sheet */
+@media (max-width: 768px) {
+  .app {
+    flex-direction: column;
+  }
+
+  .side-panel {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #ddd;
+  }
+
+  .map-area {
+    height: 45vh;
+  }
+}
